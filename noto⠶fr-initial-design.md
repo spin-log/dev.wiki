@@ -11,8 +11,6 @@
 - focusing on `fr`, the site will have multiple categories (e.g. AI, GDPR, digital in Macron's government, open data, etc.)
   - these categories will be the directories under `~/noto/fr/` (for my own notes, 'workings out' etc.), the directories under `~/spin/w/noto/fr/`
 
----
-
 ### site design
 
 - I'm starting from Moritz's site (which according to the code comments was itself from another template)
