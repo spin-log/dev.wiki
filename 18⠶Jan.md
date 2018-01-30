@@ -4,4 +4,4 @@
 
 ## 30
 
-- [[new reed logs: vid, src, doc]]
+- [[new reed logs: vid, src, doc, edu, pol]]
