@@ -13,6 +13,9 @@
 - also decided that anything that's basic, guides to the basics of programming (as reminder or just because it's newly written) e.g. blogs on Python class internals, count as 'docs' (it's the unofficial community form of the same thing)
 
 - decided to also add `edu` (educational materials and how-to guides for simple things, cf. stat. theory blog posts)
+  - if an article describes the process of doing something but doesn't provide a guide to do it yourself (e.g. [this, on style transfer](https://becominghuman.ai/creating-intricate-art-with-neural-style-transfer-e5fee5f89481)) then it can't go in `edu`
+  - if something is just to 'observe' or comment on something rather than to teach or walk through (whether practically or theoretically) then it's not educational (though it may be insightful or interesting)
+  - as a general rule, prefer educational over observational
 - decided to also add `pol` (things that fall into the `poll` category but don't merit a full [`pen`](https://github.com/qu-poll/pen/wiki/) entry)
 
 - N.B. when adding new logs, select all + copy the `web` log (from which you're reducing) and run:
