@@ -24,3 +24,14 @@
   xclip -o | sed '/-/d' | xclip -sel clip
   ```
   to get a no-entry version of the same list (obviously)
+
+- lastly I decided [or rather, confirmed a decision made previously] to make an `ocu` log under `reed`, as well as the `log` repo under the `naiveoculus` org
+  - I omitted from the `edu` log any ML-related articles which, rather than giving "a walkthrough" [often at quite an introductory level] discussed research-level concepts, preprints/recent developments etc., such as Ferenc Huszár's blog posts on [inference.vc](http://inference.vc/).
+  - this achieves a nice separation of types of resource, somewhat according to an idea of "what do you want to do?"
+    - `ocu`: read a technical discussion, which will presume high level knowledge and hence potentially be the most informative resources (else will be usable as a guide into higher level theoretical details)
+    - `src`: read the source code directly
+    - `edu`: to educate yourself/be given a thorough explanation or walked through something
+    - `doc`: to study software documentation, or guides to introductory/basic topics (e.g. PL features)
+    - `inf`: to read media perspectives (newspapers, tech press, etc.)
+    - `vid`: to watch a talk/lecture etc.
+    - `pol`: to read perspectives of interest to the political dimension of CS/AI etc., but not necessarily of immediate relevance to implementation/study (e.g. GDPR, business regulation, government/thinktank  publications, and so on)
