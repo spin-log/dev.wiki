@@ -1,1 +1,1 @@
-- via `edu-log`⠶`18`⠶`Jan`⠶[`26`](https://github.com/qu-reeds/edu-log/wiki/18%E2%A0%B6Jan#26)
+- via `edu-log`: `18`⠶`Jan`⠶[`26`](https://github.com/qu-reeds/edu-log/wiki/18%E2%A0%B6Jan#26)
