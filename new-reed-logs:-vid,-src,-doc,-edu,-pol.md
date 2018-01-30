@@ -11,3 +11,12 @@
 
 - decided StackOverflow counts as 'documentation' (in a way, i.e. in the way it's used)
 - also decided that anything that's basic, guides to the basics of programming (as reminder or just because it's newly written) e.g. blogs on Python class internals, count as 'docs' (it's the unofficial community form of the same thing)
+
+- decided to also add `edu` (educational materials and how-to guides for simple things, cf. stat. theory blog posts)
+- decided to also add `pol` (things that fall into the `poll` category but don't merit a full [`pen`](https://github.com/qu-poll/pen/wiki/) entry)
+
+- N.B. when adding new logs, select all + copy the `web` log (from which you're reducing) and run:
+  ```
+  xclip -o | sed '/-/d' | xclip -sel clip
+  ```
+  to get a no-entry version of the same list (obviously)
