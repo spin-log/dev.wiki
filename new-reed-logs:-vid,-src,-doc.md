@@ -10,3 +10,4 @@
     - when left in `web` tended toward detracting from its purpose of keeping particularly noteworthy links
 
 - decided StackOverflow counts as 'documentation' (in a way, i.e. in the way it's used)
+- also decided that anything that's basic, guides to the basics of programming (as reminder or just because it's newly written) e.g. blogs on Python class internals, count as 'docs' (it's the unofficial community form of the same thing)
