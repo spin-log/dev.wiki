@@ -8,3 +8,5 @@
   - `doc`: documentation -- may be helpful in excavating a train of thought while developing
     - also may help prioritise revisiting content to study further
     - when left in `web` tended toward detracting from its purpose of keeping particularly noteworthy links
+
+- decided StackOverflow counts as 'documentation' (in a way, i.e. in the way it's used)
