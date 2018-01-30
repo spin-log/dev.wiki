@@ -1,0 +1,10 @@
+- I changed the purpose of `inf-log` from being a `pen`-like\* store of source listings [for [`qu⠶feeds`](https://github.com/spin-log/dev-propose/wiki/queck-feeds)] to being a log, removing news entries from `web`
+  - \* [e.g. [`poll`](https://github.com/qu-poll/pen/wiki)]
+  - in general, I wasn't adding news entries to `web-log`, just those particularly worth saving [e.g. on AI, tech regulation, etc.], and this will remain the guidance for `inf-log`
+- I added new logs to further decrease the load in `web-log` (also providing potential structure for future display):
+  - `vid`: videos -- I found a few videos, which don't really fit into `web` as the URL gives no hint of content
+    - will probably standardise adding information to these entries (speaker, title, etc.)
+  - `src`: source code -- I think separating this from general `web` will help prioritise reading code
+  - `doc`: documentation -- may be helpful in excavating a train of thought while developing
+    - also may help prioritise revisiting content to study further
+    - when left in `web` tended toward detracting from its purpose of keeping particularly noteworthy links
