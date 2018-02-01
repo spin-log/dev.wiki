@@ -1,1 +1,1 @@
-Welcome to the dev wiki!
+`spin ⠶ log ⠶ dev`
