@@ -10,6 +10,7 @@ This is fine, just required determining the format of the problem
 - let the date cutoff be 1 July 2017 (first subsequent log is mid-July)
 - let each entry here denote multiple papers, and others none (e.g. where a paper is later in a thread)
 - ignore Unix timestamp (`span._timestamp`'s `data-time` attribute)
+  - ...or store that as the ID? if this to be more of a database...? 🤔  (except it's kind of not...)
 
 |Property|ref|
 |--------|---|
@@ -25,3 +26,10 @@ Also useful to tag would be:
 - images
 
 but I'll leave these as something to potentially acquire in post-processing, these 3 are the most important things to get
+
+### also
+
+- videos (format: link tweet which appears below its video link)
+- a certain DL researcher deleted all their tweets... –_–
+- also some just text with a link
+- also some just an arxiv link
