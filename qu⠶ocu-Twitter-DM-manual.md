@@ -33,3 +33,9 @@ but I'll leave these as something to potentially acquire in post-processing, the
 - a certain DL researcher deleted all their tweets... –_–
 - also some just text with a link
 - also some just an arxiv link
+
+## Code
+
+```js
+tweet_list = document.querySelectorAll('ol.DMConversation-content li.DirectMessage')
+```
