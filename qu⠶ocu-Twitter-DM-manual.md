@@ -14,12 +14,12 @@ This is fine, just required determining the format of the problem
 
 |Property|ref|
 |--------|---|
-|`date_logged`|`(li div.DirectMessage-footer span.DirectMessage-footerItem span._timestamp).textContent`|
 |`tw_src_url`|`(li div.QuoteTweet-container a.QuoteTweet-link).href`|
 |`tw_src_url_id`|`(li div.QuoteTweet-container a.QuoteTweet-link).data-item-id`|
 |`tw_src_auth`|`(li div.QuoteTweet-container a.QuoteTweet-link).data-screen-name`|
 |`tw_text`|`(li div.QuoteTweet-innerContainer div.tweet-content div.QuoteTweet-text).textContent|
-|`url(s)`|`map: [(li div.QuoteTweet-container div.QuoteTweet-text span.twitter-timeline-link)], getAttribute('data-expanded-url')`|
+|`date_logged`|`(li div.DirectMessage-footer span.DirectMessage-footerItem span._timestamp).textContent`|
+|`url_set`|`map: [(li div.QuoteTweet-container div.QuoteTweet-text span.twitter-timeline-link)], getAttribute('data-expanded-url')`|
 
 - also the tweet may be a quote tweet itself, and the link may be inside that ! but 🙄 
 
