@@ -1,0 +1,1 @@
+Finally made a Python module to write tweets in a standard format for naiveoculus (but this needn't be restricted to that bot)
