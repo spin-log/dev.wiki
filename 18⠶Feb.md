@@ -5,3 +5,7 @@
 ## 4
 
 - [[qu⠶ocu Twitter DM manual]]
+
+## 7
+
+- [[qu⠶arx⠶inf module init]]
