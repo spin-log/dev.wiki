@@ -9,3 +9,7 @@
 ## 7
 
 - [[qu⠶arx⠶inf module init]]
+
+## 9
+
+- [[French AN text process]]
