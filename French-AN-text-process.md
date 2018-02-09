@@ -55,9 +55,6 @@ cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 |\
     <Sommaire>
       <PresidentSeance>
       <Sommaire1>
-        
-      </Sommaire1>
-      <Sommaire1>
         <TitreStruct>
           <Intitule>
         </TitreStruct>
@@ -79,6 +76,9 @@ cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 |\
           </Sommaire3>
           {...}
         </Sommaire2>
+      </Sommaire1>
+      <Sommaire1>
+        <TitreStruct>
       </Sommaire1>
     </Sommaire>
   </Metadonnees>
