@@ -63,7 +63,9 @@ cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 |\
         </TitreStruct>
         <Sommaire2>
           <Sommaire3>
-            <TitreStruct>: 1
+            <TitreStruct>
+              <Intitule>
+            </TitreStruct>
             <Para>
               {...}
             </Para>
