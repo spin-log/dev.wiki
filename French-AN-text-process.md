@@ -1,5 +1,7 @@
 - via: [`dev-propose`](https://github.com/spin-log/dev-propose/wiki/French-AN-text-process/)
 
+- XML via: http://data.assemblee-nationale.fr/travaux-parlementaires/debats (etc.)
+
 - only the votes seem to have been updated with data for 2018 (no _séances/questions publiques_)
   - `spin`⠶`m`⠶`comp`⠶`cyl`⠶`poll`⠶`fr`⠶`an`⠶`votes`
 
