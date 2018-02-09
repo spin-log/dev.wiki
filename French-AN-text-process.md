@@ -21,7 +21,7 @@ cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 |\
 2018-02-07
 ```
 
-- the tree for seances looks like:
+- the tree for séances looks like:
 
   ```xml
   <syceronBrut>
