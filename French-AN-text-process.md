@@ -53,6 +53,32 @@ cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 |\
     <horaire_GMT>
     <Heure_generation>
     <Sommaire>
+      <PresidentSeance>
+      <Sommaire1>
+        
+      </Sommaire1>
+      <Sommaire1>
+        <TitreStruct>
+          <Intitule>
+        </TitreStruct>
+        <Sommaire2>
+          <Sommaire3>
+            <TitreStruct>: 1
+            <Para>
+              {...}
+            </Para>
+            <Para>
+              {...}
+            </Para>
+            {...}
+          </Sommaire3>
+          <Sommaire3>
+            {...}
+          </Sommaire3>
+          {...}
+        </Sommaire2>
+      </Sommaire1>
+    </Sommaire>
   </Metadonnees>
   <Contenu>
     <Quantiemes>
