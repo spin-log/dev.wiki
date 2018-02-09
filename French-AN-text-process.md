@@ -1,6 +1,6 @@
 - via: [`dev-propose`](https://github.com/spin-log/dev-propose/wiki/French-AN-text-process/)
 
-- only the votes seem to have been updated with data for 2018 (no _seances/questions publiques_)
+- only the votes seem to have been updated with data for 2018 (no _séances/questions publiques_)
   - `spin`⠶`m`⠶`comp`⠶`cyl`⠶`poll`⠶`fr`⠶`an`⠶`votes`
 
 ```sh
