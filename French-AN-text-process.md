@@ -4,7 +4,7 @@
   - `spin`⠶`m`⠶`comp`⠶`cyl`⠶`poll`⠶`fr`⠶`an`⠶`votes`
 
 ```sh
-cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 | sort | cut -d\> -f 2 | s
+cat Scrutins_XIV.xml | tr '<' '\n' | grep 'date' | grep 2018 | sort | uniq | cut -d\> -f 2
 ```
 
 ```
