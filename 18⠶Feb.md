@@ -17,3 +17,4 @@
 ## 14
 
 - [[arb⠶ind modularise]]
+- [[HP fold solver Julia rewrite]]
